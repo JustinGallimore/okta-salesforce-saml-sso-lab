@@ -2,7 +2,6 @@
 
 ## What went well
 
-- Building this in Okta instead of waiting on PingOne AIC tenant access meant I wasn't blocked from getting hands on before shadowing my senior engineer. The core SAML concepts, trust establishment, metadata exchange, identity mapping, transferred directly and gave me a real reference point going into that session instead of a purely theoretical one.
 - Using Salesforce's own SAML Assertion Validator and Login History tools instead of guessing from the generic login error was the right call. It narrowed the problem from "something is broken somewhere" to a specific, confirmable status in a couple of steps.
 - Treating the Remote Site Settings block and the SAML Enabled toggle as real findings worth documenting, rather than annoyances to skip past, ended up producing a stronger project than a clean first-try success would have.
 
